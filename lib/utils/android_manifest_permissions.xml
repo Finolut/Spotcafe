@@ -1,0 +1,18 @@
+<!-- android/app/src/main/AndroidManifest.xml -->
+<!-- Tambahkan 3 baris permission ini SEBELUM tag <application> -->
+
+<!--
+INSTRUKSI:
+1. Buka file: android/app/src/main/AndroidManifest.xml
+2. Cari baris <manifest ...>
+3. Paste 3 permission di bawah ini tepat setelah tag <manifest>
+-->
+
+<!-- Internet - untuk load data dari Supabase dan tile OSM -->
+<uses-permission android:name="android.permission.INTERNET"/>
+
+<!-- GPS kasar (cell tower & wifi) -->
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+
+<!-- GPS presisi (GPS chip) -->
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>

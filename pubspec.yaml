@@ -1,0 +1,46 @@
+name: spotcafe
+description: Aplikasi direktori cafe berbasis peta untuk Surabaya
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Supabase - database & API
+  supabase_flutter: ^2.3.0
+  google_sign_in: ^6.2.1
+
+  # Map - OpenStreetMap (gratis, no API key)
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.0
+
+  # GPS - lokasi pengguna realtime
+  geolocator: ^11.0.0
+
+  # Buka Google Maps / Waze untuk rute
+  url_launcher: ^6.2.0
+
+  # HTTP client cadangan
+  http: ^1.2.0
+
+  # UI helpers
+  cached_network_image: ^3.3.0   # cache foto cafe
+  flutter_rating_bar: ^4.0.1     # bintang rating
+  shimmer: ^3.0.0                # loading skeleton
+  google_fonts: ^6.1.0           # DM Sans typography
+  image_picker: ^1.1.2           # Ambil foto dari galeri
+  flutter_tts: ^4.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
